@@ -20,3 +20,17 @@ rather than silently working around it.
 
 Never push or merge without being asked - merge and push are the user's decisions, not
 side effects of finishing a task.
+
+**One standing exception: internal tooling may merge into `develop` without asking** (Mark,
+16 December 2026, because his reviews were the bottleneck). All of these must hold:
+
+- The repo is the studio's own tooling: `bain-studio`, `bain-skills`, `bain-tools`,
+  `bain-theme-factory` or `upwork-proposals`. Never a client repo, a published plugin or theme, or
+  bain.design.
+- A separate session, not the one that wrote the code, has reviewed the branch and found nothing
+  that must be fixed first.
+- The test suite passes on the merged result.
+
+Then merge with `--no-ff` and tick the task off with `sync.py --complete-task`. Work that needs
+Mark's decision, or spends money, sends anything or touches a live site, still goes to him.
+Releases, merges to `main` and pushes stay his.
