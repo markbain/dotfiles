@@ -35,3 +35,10 @@ Then merge with `--no-ff` and tick the task off with `sync.py --complete-task`. 
 Mark's decision, or spends money, sends anything or touches a live site, still goes to him.
 Releases, merges to `main` and pushes stay his. A factory theme is never uploaded without his
 sign-off.
+
+**Client projects are to follow, for low-risk work only** (Mark, 16 December 2026). It applies to a
+client project once the automatic risk rating is live (BSTD-970) and the project is switched on for it
+(BSTD-969), KF-WEB first. Then low-risk work that passed a separate review may merge into that
+project's `develop`, and its task stays open until it is tested at release. High-risk work goes to
+Mark, on client and internal projects alike. Until both are in place, the "never a client repo" line
+above stands, and a session does not rate its own work to get round it.
