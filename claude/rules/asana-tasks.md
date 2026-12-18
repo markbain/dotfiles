@@ -72,7 +72,8 @@ the studio sees it, it is easy to undo, and it is not a decision. Then:
 python3 /media/data/dev/bain-studio/studio/sync.py --complete-task {ID} --reason "{why it is done}"
 ```
 
-It posts the reason as a silent comment and refuses open subtasks or a "Waiting on Mark" tag.
+It posts the reason as a silent comment and refuses open subtasks. A "Waiting on Mark" tag no
+longer blocks it: the tag is retired (Mark, 16 December 2026).
 `--reopen-task {ID} --reason "..."` undoes it. Anything that needs his review, his decision or
 his eyes outside the studio gets a `Review`/`Done` note instead, and he ticks it.
 

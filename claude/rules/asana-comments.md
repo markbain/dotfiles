@@ -42,8 +42,8 @@ block to the end of the same comment, below a blank line. The summary above it s
 **no path, branch, commit, URL or file name** — not in `Review:`, not in a `Check:` item.
 `sync.py` refuses an `@mark` summary that carries one.
 
-**"Waiting on Mark" tag.** A `Review`, `Blocked` or `Done` note tags the task; every full sync
-removes the tag once the task is completed or Mark has replied. Never add or remove it by hand.
+**"Waiting on Mark" tag: retired** (Mark, 16 December 2026, BSTD-954). No note adds it and it
+never stops a task being ticked off. The sync removes any left over; never add it by hand.
 
 From inside a project, write the same string as the task's `**Progress:**` line in
 `asana-mirror.md` and let the scheduled sync post it. `||` separates blocks, expanded to
