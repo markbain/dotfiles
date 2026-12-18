@@ -204,7 +204,6 @@
   [[default]]
     [[[child0]]]
       fullscreen = False
-      last_active_term = 56ff669e-0b6d-4ca1-8ec1-bbeded8920d7
       last_active_window = True
       maximised = True
       order = 0
@@ -218,7 +217,6 @@
       parent = child0
       profile = Juniper
       type = Terminal
-      uuid = 56ff669e-0b6d-4ca1-8ec1-bbeded8920d7
   [[studio]]
     [[[window0]]]
       fullscreen = False
@@ -245,14 +243,12 @@
       parent = pane0
       profile = Grape
       type = Terminal
-      uuid = 54898bf4-611c-4275-927d-f5ff341f02ca
     [[[termright0]]]
       command = "bash -c 'cd /home/bain/code/misc/js/astrojs/client/mhairi_mcf && exec bash'"
       order = 1
       parent = pane0
       profile = Plum
       type = Terminal
-      uuid = bee7d5a5-d1c9-471f-8f39-b25a8a8f2a37
     [[[pane1]]]
       order = 1
       parent = notebook0
@@ -265,14 +261,12 @@
       parent = pane1
       profile = Navy
       type = Terminal
-      uuid = cbd786e4-88b7-401f-b0aa-9aeb4eb4d42a
     [[[termright1]]]
       command = "bash -c 'cd /media/data/dev/misc/upwork-proposals && exec bash'"
       order = 1
       parent = pane1
       profile = Graphite
       type = Terminal
-      uuid = 7f22a3f8-73ef-4c3a-9dff-371edd0488ac
     [[[pane2]]]
       order = 2
       parent = notebook0
@@ -285,14 +279,12 @@
       parent = pane2
       profile = Juniper
       type = Terminal
-      uuid = 47eed7cf-7d94-4c3b-bb0c-cc51878e983e
     [[[termright2]]]
       command = "bash -c 'cd /home/bain/code/vvv/clients/www/nore && exec bash'"
       order = 1
       parent = pane2
       profile = Teal
       type = Terminal
-      uuid = 43258b10-042c-4414-b493-43fa0bddd894
     [[[pane3]]]
       order = 3
       parent = notebook0
@@ -305,14 +297,12 @@
       parent = pane3
       profile = Brick
       type = Terminal
-      uuid = dacd6f8f-3fa5-480f-b708-0fccc854c537
     [[[termright3]]]
       command = "bash -c 'cd /media/data/dev/bain/www/bain.design && exec bash'"
       order = 1
       parent = pane3
       profile = Umber
       type = Terminal
-      uuid = 6bd64988-796f-4c83-9416-29a884db6b5a
     [[[pane4]]]
       order = 4
       parent = notebook0
@@ -325,14 +315,12 @@
       parent = pane4
       profile = Petrol
       type = Terminal
-      uuid = bab4f050-b7f2-467f-b1a5-9fa92f9ca79a
     [[[termright4]]]
       command = "bash -c 'cd /media/data/dev/vvv/clients/www/buddhist-film-foundation && exec bash'"
       order = 1
       parent = pane4
       profile = Midnight
       type = Terminal
-      uuid = 2eb375a6-7748-4e8a-8870-875a74a0cd53
     [[[pane5]]]
       order = 5
       parent = notebook0
@@ -345,14 +333,12 @@
       parent = pane5
       profile = Grape
       type = Terminal
-      uuid = 9c2bb819-c95c-40ca-8eef-41d5feb78148
     [[[termright5]]]
       command = "bash -c 'cd /media/data/dev/misc/premium_domains && exec bash'"
       order = 1
       parent = pane5
       profile = Plum
       type = Terminal
-      uuid = 0745a358-108e-4566-b975-22591e4cdef6
     [[[pane6]]]
       order = 6
       parent = notebook0
@@ -365,14 +351,12 @@
       parent = pane6
       profile = Navy
       type = Terminal
-      uuid = 30fc2a6c-39ad-4043-a879-04c201893205
     [[[termright6]]]
       command = "bash -c 'cd /media/data/dev/vvv/clients/www/kf-21 && exec bash'"
       order = 1
       parent = pane6
       profile = Graphite
       type = Terminal
-      uuid = 191f82fc-654b-404d-8e29-65d4b7876a13
     [[[pane7]]]
       order = 7
       parent = notebook0
@@ -385,14 +369,12 @@
       parent = pane7
       profile = Juniper
       type = Terminal
-      uuid = 58781a8d-1ae6-42a8-8cea-d229b99d8868
     [[[termright7]]]
       command = "bash -c 'cd /media/data/dev/bain-studio && exec bash'"
       order = 1
       parent = pane7
       profile = Teal
       type = Terminal
-      uuid = dd7709a6-8f6b-4047-b4c1-34bb86f60b31
   [[projects]]
     [[[child0]]]
       fullscreen = False
@@ -407,7 +389,6 @@
     [[[child1]]]
       active_page = 1
       labels = None, None
-      last_active_term = 56ff669e-0b6d-4ca1-8ec1-bbeded8920d7, f77bd1ac-19f5-4a00-ae1d-1b419d1021dc
       order = 0
       parent = child0
       type = Notebook
@@ -422,17 +403,14 @@
       parent = child2
       profile = Grape
       type = Terminal
-      uuid = 56ff669e-0b6d-4ca1-8ec1-bbeded8920d7
     [[[terminal4]]]
       order = 1
       parent = child2
       profile = Midnight
       type = Terminal
-      uuid = 27d335a9-f8de-475a-8c30-9d084d184f48
     [[[terminal5]]]
       order = 1
       parent = child1
       profile = Grape
       type = Terminal
-      uuid = f77bd1ac-19f5-4a00-ae1d-1b419d1021dc
 [plugins]
