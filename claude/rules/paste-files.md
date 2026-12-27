@@ -12,6 +12,15 @@ Plain text, the content and nothing else. No frontmatter, no header, no "here is
 your text" preamble, no surrounding backticks. Name the full absolute path in
 the reply.
 
+**Open it for him straight away**, every time, without being asked:
+
+```bash
+setsid -f xdg-open ~/paste-NNNNNN.txt >/dev/null 2>&1
+```
+
+Open it once the text is final (after the copywriter's pass, if there is one), and again after
+any later rewrite. Added 2026-12-21, at Mark's request.
+
 **Never put it on the clipboard.** Not with `xclip`, not with `xsel`, not by any
 other route. The clipboard is Mark's, it holds whatever he was working with, and
 writing to it destroys that silently with no way to restore it. A file costs him
