@@ -96,6 +96,15 @@ alias nas-reconnect='"/media/data/Dropbox/Personal/Personal Notes/Tech/Media Cen
 alias asana-chrome='/opt/google/chrome/google-chrome --user-data-dir="$HOME/.config/chrome-asana"'
 alias slack-chrome='/opt/google/chrome/google-chrome --user-data-dir="$HOME/.config/chrome-slack"'
 
+# Keep the tmux pane title non-empty at every prompt. Claude Code leaves it blank
+# on exit, and tmux-resurrect drops a blank field when it saves, shifting the
+# rest along: the directory is lost and the pane restores to $HOME.
+_tmux_pane_title() {
+  [[ -n "$TMUX" ]] && print -Pn '\e]2;%~\a'
+}
+autoload -Uz add-zsh-hook
+add-zsh-hook precmd _tmux_pane_title
+
 # Resolve symlinks on cd so $PWD always reflects the physical path
 # (fixes ddev "project root already set" errors when entering via a symlink)
 setopt chase_links
